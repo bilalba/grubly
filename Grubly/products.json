@@ -1,0 +1,707 @@
+[
+  {
+    "id": "pizza-1",
+    "name": "Margherita Pizza",
+    "price": 14.99,
+    "originalPrice": 17.99,
+    "category": "Pizza",
+    "brand": "Tony's Pizzeria",
+    "description": "Classic Neapolitan pizza with fresh mozzarella, San Marzano tomato sauce, and fragrant basil leaves on a hand-tossed thin crust.",
+    "imageURL": "margherita-pizza",
+    "specifications": {
+      "Calories": "850 kcal",
+      "Protein": "32g",
+      "Carbs": "98g",
+      "Fat": "28g",
+      "Serving Size": "12 inch"
+    },
+    "reviews": [
+      {
+        "id": "r1",
+        "author": "PizzaLover42",
+        "rating": 5,
+        "title": "Authentic Italian taste!",
+        "comment": "Best margherita in town. The crust is perfectly charred and the mozzarella is so fresh.",
+        "date": "2024-10-15"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 245,
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "id": "pizza-2",
+    "name": "Pepperoni Supreme",
+    "price": 16.99,
+    "originalPrice": null,
+    "category": "Pizza",
+    "brand": "Tony's Pizzeria",
+    "description": "Loaded with crispy pepperoni, melted mozzarella, and our signature tomato sauce on a thick, chewy crust.",
+    "imageURL": "pepperoni-pizza",
+    "specifications": {
+      "Calories": "1100 kcal",
+      "Protein": "45g",
+      "Carbs": "105g",
+      "Fat": "48g",
+      "Serving Size": "14 inch"
+    },
+    "reviews": [],
+    "rating": 4.6,
+    "reviewCount": 189,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "pizza-3",
+    "name": "Truffle Mushroom Pizza",
+    "price": 21.99,
+    "originalPrice": 24.99,
+    "category": "Pizza",
+    "brand": "Tony's Pizzeria",
+    "description": "Gourmet pizza topped with wild mushrooms, truffle oil, fontina cheese, and fresh thyme.",
+    "imageURL": "truffle-mushroom-pizza",
+    "specifications": {
+      "Calories": "920 kcal",
+      "Protein": "28g",
+      "Carbs": "88g",
+      "Fat": "42g",
+      "Serving Size": "12 inch"
+    },
+    "reviews": [],
+    "rating": 4.7,
+    "reviewCount": 98,
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "id": "pizza-4",
+    "name": "BBQ Chicken Pizza",
+    "price": 17.99,
+    "originalPrice": null,
+    "category": "Pizza",
+    "brand": "Tony's Pizzeria",
+    "description": "Smoky BBQ sauce, grilled chicken, red onions, and cilantro on a crispy thin crust.",
+    "imageURL": "bbq-chicken-pizza",
+    "specifications": {
+      "Calories": "980 kcal",
+      "Protein": "42g",
+      "Carbs": "95g",
+      "Fat": "38g",
+      "Serving Size": "12 inch"
+    },
+    "reviews": [],
+    "rating": 4.4,
+    "reviewCount": 156,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "pizza-5",
+    "name": "Four Cheese Calzone",
+    "price": 15.99,
+    "originalPrice": null,
+    "category": "Pizza",
+    "brand": "Tony's Pizzeria",
+    "description": "Folded pizza pocket stuffed with mozzarella, ricotta, parmesan, and provolone with marinara dipping sauce.",
+    "imageURL": "four-cheese-calzone",
+    "specifications": {
+      "Calories": "1050 kcal",
+      "Protein": "48g",
+      "Carbs": "82g",
+      "Fat": "52g",
+      "Serving Size": "1 calzone"
+    },
+    "reviews": [],
+    "rating": 4.3,
+    "reviewCount": 72,
+    "inStock": false,
+    "isFeatured": false
+  },
+  {
+    "id": "pizza-6",
+    "name": "Garlic Breadsticks",
+    "price": 7.99,
+    "originalPrice": 9.99,
+    "category": "Pizza",
+    "brand": "Tony's Pizzeria",
+    "description": "Warm breadsticks brushed with garlic butter and parmesan, served with marinara sauce.",
+    "imageURL": "garlic-breadsticks",
+    "specifications": {
+      "Calories": "420 kcal",
+      "Protein": "12g",
+      "Carbs": "52g",
+      "Fat": "18g",
+      "Serving Size": "6 pieces"
+    },
+    "reviews": [],
+    "rating": 4.5,
+    "reviewCount": 312,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "sushi-1",
+    "name": "Rainbow Roll",
+    "price": 18.99,
+    "originalPrice": 22.99,
+    "category": "Sushi",
+    "brand": "Sakura Sushi",
+    "description": "California roll topped with an assortment of fresh sashimi including tuna, salmon, yellowtail, and avocado.",
+    "imageURL": "rainbow-roll",
+    "specifications": {
+      "Calories": "520 kcal",
+      "Protein": "28g",
+      "Carbs": "62g",
+      "Fat": "16g",
+      "Pieces": "8 pieces"
+    },
+    "reviews": [
+      {
+        "id": "r2",
+        "author": "SushiFanatic",
+        "rating": 5,
+        "title": "Fresh and beautiful!",
+        "comment": "The fish is incredibly fresh. Presentation is gorgeous. Will order again!",
+        "date": "2024-11-02"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 367,
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "id": "sushi-2",
+    "name": "Spicy Tuna Roll",
+    "price": 13.99,
+    "originalPrice": null,
+    "category": "Sushi",
+    "brand": "Sakura Sushi",
+    "description": "Fresh tuna mixed with spicy mayo and sriracha, rolled with cucumber and sesame seeds.",
+    "imageURL": "spicy-tuna-roll",
+    "specifications": {
+      "Calories": "380 kcal",
+      "Protein": "22g",
+      "Carbs": "48g",
+      "Fat": "12g",
+      "Pieces": "8 pieces"
+    },
+    "reviews": [],
+    "rating": 4.5,
+    "reviewCount": 201,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "sushi-3",
+    "name": "Dragon Roll",
+    "price": 19.99,
+    "originalPrice": null,
+    "category": "Sushi",
+    "brand": "Sakura Sushi",
+    "description": "Shrimp tempura roll topped with sliced avocado and drizzled with eel sauce and spicy mayo.",
+    "imageURL": "dragon-roll",
+    "specifications": {
+      "Calories": "580 kcal",
+      "Protein": "24g",
+      "Carbs": "68g",
+      "Fat": "22g",
+      "Pieces": "8 pieces"
+    },
+    "reviews": [],
+    "rating": 4.7,
+    "reviewCount": 178,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "sushi-4",
+    "name": "Salmon Sashimi Platter",
+    "price": 24.99,
+    "originalPrice": 29.99,
+    "category": "Sushi",
+    "brand": "Sakura Sushi",
+    "description": "12 pieces of premium Atlantic salmon sashimi, served with pickled ginger, wasabi, and soy sauce.",
+    "imageURL": "salmon-sashimi",
+    "specifications": {
+      "Calories": "360 kcal",
+      "Protein": "42g",
+      "Carbs": "2g",
+      "Fat": "18g",
+      "Pieces": "12 pieces"
+    },
+    "reviews": [],
+    "rating": 4.8,
+    "reviewCount": 145,
+    "inStock": false,
+    "isFeatured": false
+  },
+  {
+    "id": "sushi-5",
+    "name": "Miso Soup",
+    "price": 5.99,
+    "originalPrice": null,
+    "category": "Sushi",
+    "brand": "Sakura Sushi",
+    "description": "Traditional Japanese miso soup with tofu, wakame seaweed, and green onions.",
+    "imageURL": "miso-soup",
+    "specifications": {
+      "Calories": "84 kcal",
+      "Protein": "6g",
+      "Carbs": "8g",
+      "Fat": "3g",
+      "Serving Size": "12 oz"
+    },
+    "reviews": [],
+    "rating": 4.2,
+    "reviewCount": 89,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "sushi-6",
+    "name": "Edamame",
+    "price": 6.99,
+    "originalPrice": null,
+    "category": "Sushi",
+    "brand": "Sakura Sushi",
+    "description": "Steamed young soybeans seasoned with sea salt. A perfect starter.",
+    "imageURL": "edamame",
+    "specifications": {
+      "Calories": "190 kcal",
+      "Protein": "17g",
+      "Carbs": "13g",
+      "Fat": "8g",
+      "Serving Size": "8 oz"
+    },
+    "reviews": [],
+    "rating": 4.3,
+    "reviewCount": 134,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "mexican-1",
+    "name": "Carne Asada Burrito",
+    "price": 13.99,
+    "originalPrice": null,
+    "category": "Mexican",
+    "brand": "El Fuego",
+    "description": "Grilled steak, cilantro-lime rice, black beans, pico de gallo, sour cream, and guacamole wrapped in a warm flour tortilla.",
+    "imageURL": "carne-asada-burrito",
+    "specifications": {
+      "Calories": "920 kcal",
+      "Protein": "45g",
+      "Carbs": "85g",
+      "Fat": "38g",
+      "Serving Size": "1 burrito"
+    },
+    "reviews": [
+      {
+        "id": "r3",
+        "author": "BurritoKing",
+        "rating": 5,
+        "title": "Massive and delicious!",
+        "comment": "This burrito is huge and packed with flavor. The carne asada is perfectly seasoned.",
+        "date": "2024-09-20"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 298,
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "id": "mexican-2",
+    "name": "Street Tacos (3 pack)",
+    "price": 11.99,
+    "originalPrice": 13.99,
+    "category": "Mexican",
+    "brand": "El Fuego",
+    "description": "Three corn tortilla tacos with your choice of al pastor, carnitas, or chicken, topped with onions, cilantro, and salsa verde.",
+    "imageURL": "street-tacos",
+    "specifications": {
+      "Calories": "680 kcal",
+      "Protein": "35g",
+      "Carbs": "62g",
+      "Fat": "28g",
+      "Serving Size": "3 tacos"
+    },
+    "reviews": [],
+    "rating": 4.6,
+    "reviewCount": 412,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "mexican-3",
+    "name": "Loaded Nachos",
+    "price": 12.99,
+    "originalPrice": null,
+    "category": "Mexican",
+    "brand": "El Fuego",
+    "description": "Crispy tortilla chips loaded with queso, seasoned ground beef, jalapenos, black beans, sour cream, and pico de gallo.",
+    "imageURL": "loaded-nachos",
+    "specifications": {
+      "Calories": "1150 kcal",
+      "Protein": "38g",
+      "Carbs": "95g",
+      "Fat": "62g",
+      "Serving Size": "Shareable"
+    },
+    "reviews": [],
+    "rating": 4.4,
+    "reviewCount": 187,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "mexican-4",
+    "name": "Chicken Quesadilla",
+    "price": 10.99,
+    "originalPrice": null,
+    "category": "Mexican",
+    "brand": "El Fuego",
+    "description": "Grilled flour tortilla stuffed with seasoned chicken, melted cheese, peppers, and onions. Served with salsa and sour cream.",
+    "imageURL": "chicken-quesadilla",
+    "specifications": {
+      "Calories": "750 kcal",
+      "Protein": "38g",
+      "Carbs": "58g",
+      "Fat": "35g",
+      "Serving Size": "1 quesadilla"
+    },
+    "reviews": [],
+    "rating": 4.3,
+    "reviewCount": 156,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "mexican-5",
+    "name": "Guacamole & Chips",
+    "price": 8.99,
+    "originalPrice": null,
+    "category": "Mexican",
+    "brand": "El Fuego",
+    "description": "House-made guacamole with ripe avocados, lime, cilantro, and diced tomatoes, served with warm tortilla chips.",
+    "imageURL": "guacamole-chips",
+    "specifications": {
+      "Calories": "480 kcal",
+      "Protein": "6g",
+      "Carbs": "42g",
+      "Fat": "32g",
+      "Serving Size": "8 oz"
+    },
+    "reviews": [],
+    "rating": 4.5,
+    "reviewCount": 223,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "mexican-6",
+    "name": "Churros",
+    "price": 7.99,
+    "originalPrice": 9.99,
+    "category": "Mexican",
+    "brand": "El Fuego",
+    "description": "Crispy fried dough sticks coated in cinnamon sugar, served with chocolate and caramel dipping sauces.",
+    "imageURL": "churros",
+    "specifications": {
+      "Calories": "420 kcal",
+      "Protein": "5g",
+      "Carbs": "58g",
+      "Fat": "18g",
+      "Serving Size": "5 pieces"
+    },
+    "reviews": [],
+    "rating": 4.6,
+    "reviewCount": 189,
+    "inStock": false,
+    "isFeatured": false
+  },
+  {
+    "id": "burger-1",
+    "name": "Classic Smash Burger",
+    "price": 12.99,
+    "originalPrice": null,
+    "category": "Burgers",
+    "brand": "Smash Burger Co.",
+    "description": "Two smashed beef patties with American cheese, lettuce, tomato, pickles, and special sauce on a toasted brioche bun.",
+    "imageURL": "classic-smash-burger",
+    "specifications": {
+      "Calories": "780 kcal",
+      "Protein": "42g",
+      "Carbs": "45g",
+      "Fat": "48g",
+      "Serving Size": "1 burger"
+    },
+    "reviews": [
+      {
+        "id": "r4",
+        "author": "BurgerFanatic",
+        "rating": 5,
+        "title": "Perfect smash burger!",
+        "comment": "Crispy edges, juicy center. The special sauce ties everything together perfectly.",
+        "date": "2024-10-28"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 456,
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "id": "burger-2",
+    "name": "Bacon BBQ Burger",
+    "price": 15.99,
+    "originalPrice": 18.99,
+    "category": "Burgers",
+    "brand": "Smash Burger Co.",
+    "description": "Double patty with crispy bacon, cheddar cheese, onion rings, and smoky BBQ sauce on a toasted bun.",
+    "imageURL": "bacon-bbq-burger",
+    "specifications": {
+      "Calories": "1050 kcal",
+      "Protein": "55g",
+      "Carbs": "52g",
+      "Fat": "62g",
+      "Serving Size": "1 burger"
+    },
+    "reviews": [],
+    "rating": 4.6,
+    "reviewCount": 234,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "burger-3",
+    "name": "Mushroom Swiss Burger",
+    "price": 14.99,
+    "originalPrice": null,
+    "category": "Burgers",
+    "brand": "Smash Burger Co.",
+    "description": "Beef patty topped with sauteed mushrooms, melted Swiss cheese, and garlic aioli on a pretzel bun.",
+    "imageURL": "mushroom-swiss-burger",
+    "specifications": {
+      "Calories": "820 kcal",
+      "Protein": "44g",
+      "Carbs": "42g",
+      "Fat": "48g",
+      "Serving Size": "1 burger"
+    },
+    "reviews": [],
+    "rating": 4.5,
+    "reviewCount": 167,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "burger-4",
+    "name": "Crispy Chicken Sandwich",
+    "price": 11.99,
+    "originalPrice": null,
+    "category": "Burgers",
+    "brand": "Smash Burger Co.",
+    "description": "Crispy fried chicken breast with pickles, coleslaw, and spicy mayo on a buttered brioche bun.",
+    "imageURL": "crispy-chicken-sandwich",
+    "specifications": {
+      "Calories": "720 kcal",
+      "Protein": "35g",
+      "Carbs": "58g",
+      "Fat": "38g",
+      "Serving Size": "1 sandwich"
+    },
+    "reviews": [],
+    "rating": 4.4,
+    "reviewCount": 198,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "burger-5",
+    "name": "Loaded Fries",
+    "price": 8.99,
+    "originalPrice": null,
+    "category": "Burgers",
+    "brand": "Smash Burger Co.",
+    "description": "Crispy fries topped with melted cheese, bacon bits, sour cream, and chives.",
+    "imageURL": "loaded-fries",
+    "specifications": {
+      "Calories": "650 kcal",
+      "Protein": "18g",
+      "Carbs": "72g",
+      "Fat": "32g",
+      "Serving Size": "Large"
+    },
+    "reviews": [],
+    "rating": 4.3,
+    "reviewCount": 287,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "burger-6",
+    "name": "Milkshake",
+    "price": 6.99,
+    "originalPrice": null,
+    "category": "Burgers",
+    "brand": "Smash Burger Co.",
+    "description": "Thick and creamy milkshake made with real ice cream. Choose from vanilla, chocolate, or strawberry.",
+    "imageURL": "milkshake",
+    "specifications": {
+      "Calories": "580 kcal",
+      "Protein": "12g",
+      "Carbs": "78g",
+      "Fat": "24g",
+      "Serving Size": "16 oz"
+    },
+    "reviews": [],
+    "rating": 4.5,
+    "reviewCount": 345,
+    "inStock": false,
+    "isFeatured": false
+  },
+  {
+    "id": "healthy-1",
+    "name": "Acai Power Bowl",
+    "price": 13.99,
+    "originalPrice": null,
+    "category": "Healthy",
+    "brand": "Green Bowl",
+    "description": "Blended acai topped with granola, fresh berries, banana slices, coconut flakes, and a drizzle of honey.",
+    "imageURL": "acai-bowl",
+    "specifications": {
+      "Calories": "420 kcal",
+      "Protein": "12g",
+      "Carbs": "68g",
+      "Fat": "14g",
+      "Serving Size": "16 oz"
+    },
+    "reviews": [
+      {
+        "id": "r5",
+        "author": "HealthyEater",
+        "rating": 5,
+        "title": "So refreshing!",
+        "comment": "Perfect post-workout meal. Fresh, filling, and absolutely delicious.",
+        "date": "2024-11-10"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 278,
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "id": "healthy-2",
+    "name": "Grilled Chicken Caesar Salad",
+    "price": 12.99,
+    "originalPrice": 14.99,
+    "category": "Healthy",
+    "brand": "Green Bowl",
+    "description": "Crisp romaine lettuce, grilled chicken breast, parmesan, croutons, and house-made Caesar dressing.",
+    "imageURL": "caesar-salad",
+    "specifications": {
+      "Calories": "380 kcal",
+      "Protein": "35g",
+      "Carbs": "18g",
+      "Fat": "22g",
+      "Serving Size": "Large"
+    },
+    "reviews": [],
+    "rating": 4.4,
+    "reviewCount": 167,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "healthy-3",
+    "name": "Quinoa Buddha Bowl",
+    "price": 14.99,
+    "originalPrice": null,
+    "category": "Healthy",
+    "brand": "Green Bowl",
+    "description": "Organic quinoa with roasted sweet potato, chickpeas, avocado, kale, and tahini dressing.",
+    "imageURL": "buddha-bowl",
+    "specifications": {
+      "Calories": "520 kcal",
+      "Protein": "18g",
+      "Carbs": "62g",
+      "Fat": "24g",
+      "Serving Size": "1 bowl"
+    },
+    "reviews": [],
+    "rating": 4.6,
+    "reviewCount": 134,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "healthy-4",
+    "name": "Green Detox Smoothie",
+    "price": 9.99,
+    "originalPrice": null,
+    "category": "Healthy",
+    "brand": "Green Bowl",
+    "description": "A refreshing blend of spinach, kale, banana, mango, ginger, and coconut water.",
+    "imageURL": "green-smoothie",
+    "specifications": {
+      "Calories": "220 kcal",
+      "Protein": "5g",
+      "Carbs": "48g",
+      "Fat": "2g",
+      "Serving Size": "20 oz"
+    },
+    "reviews": [],
+    "rating": 4.3,
+    "reviewCount": 198,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "healthy-5",
+    "name": "Salmon Poke Bowl",
+    "price": 17.99,
+    "originalPrice": 19.99,
+    "category": "Healthy",
+    "brand": "Green Bowl",
+    "description": "Fresh salmon cubes over sushi rice with edamame, cucumber, avocado, seaweed salad, and ponzu sauce.",
+    "imageURL": "poke-bowl",
+    "specifications": {
+      "Calories": "480 kcal",
+      "Protein": "32g",
+      "Carbs": "52g",
+      "Fat": "16g",
+      "Serving Size": "1 bowl"
+    },
+    "reviews": [],
+    "rating": 4.8,
+    "reviewCount": 212,
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "id": "healthy-6",
+    "name": "Avocado Toast",
+    "price": 10.99,
+    "originalPrice": null,
+    "category": "Healthy",
+    "brand": "Green Bowl",
+    "description": "Smashed avocado on sourdough toast with cherry tomatoes, microgreens, everything bagel seasoning, and a poached egg.",
+    "imageURL": "avocado-toast",
+    "specifications": {
+      "Calories": "350 kcal",
+      "Protein": "14g",
+      "Carbs": "32g",
+      "Fat": "20g",
+      "Serving Size": "2 slices"
+    },
+    "reviews": [],
+    "rating": 4.4,
+    "reviewCount": 156,
+    "inStock": false,
+    "isFeatured": false
+  }
+]
